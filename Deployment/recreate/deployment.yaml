@@ -7,7 +7,7 @@ spec:
   strategy: 
     type: Recreate
   selector:
-    matchLabel:
+    matchLabels:
       app: rc
   template:
     metadata:
